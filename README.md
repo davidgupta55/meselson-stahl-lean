@@ -9,7 +9,7 @@ scientific-method framework.
 > <https://www.pnas.org/doi/10.1073/pnas.44.7.671> ·
 > [open PDF](https://www.mun.ca/biology/scarr/Meselson_&_Stahl_1958_PNAS_44-671.pdf)
 
-By David Gupta (Nico), written with AI assistance as a UW Math AI Lab project.
+By David Gupta, written with AI assistance as a UW Math AI Lab project.
 MIT licensed.
 
 ## The experiment in one paragraph
